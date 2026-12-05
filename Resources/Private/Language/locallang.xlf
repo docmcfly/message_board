@@ -1,22 +1,19 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-04-20T10:30:35Z" product-name="message-board">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_messageboard/Resources/Private/Language/locallang.xlf" product-name="cy_messageboard">
+		<header/>
 		<body>
 			<trans-unit id="messageboard.form.update.submit">
-				<source>↺</source>
+				<source>Update</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.update.submit.title">
 				<source>Update</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.create.submit">
-				<source>+</source>
-			</trans-unit>
-			<trans-unit id="messageboard.form.create.submit.title">
-				<source>Add</source>
+				<source>Save</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.remove.submit">
-				<source>∅</source>
+				<source>Remove</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.remove.submit.title">
 				<source>Remove</source>
@@ -25,104 +22,78 @@
 				<source>Create a new message</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.ownMessage.editOrDelete">
-				<source>Edit or delete the public message</source>
+				<source>Edit or delete your published message</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.message.createOrEdit">
-				<source>Timestamp of creation or last edit</source>
+				<source>Created or last edited</source>
 			</trans-unit>
 			<trans-unit id="messageboard.form.message.deleteDate">
-				<source>Delete date</source>
+				<source>Deletion date</source>
 			</trans-unit>
-			
+			<trans-unit id="messageboard.error.notLoggedIn">
+				<source>You are not logged in.</source>
+			</trans-unit>
 			<trans-unit id="messageBoard.settings.title">
-				<source>Setting of the message board</source>
+				<source>Message board settings</source>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.infoMailWhenMessageBoardChanged">
-				<source>Sends an email if the message board is changed.</source>
+				<source>Send me an email when the message board changes.</source>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.infoMailWhenMessageBoardChanged.hint">
-				<source>Info mail contains only add or change information.</source>
+				<source>You are informed about new and changed messages.</source>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.submit">
 				<source>Save</source>
 			</trans-unit>
-
 			<trans-unit id="messageBoard.settings.error.notLoggedIn">
 				<source>You are not logged in.</source>
 			</trans-unit>
-			
-			 
 			<trans-unit id="task.messageBoardInformation.title">
-				<source>Message board change informater</source>
+				<source>Message board: notification</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.description">
-				<source>Informs the user if the message board is changed.</source>
+				<source>Sends info emails about changes and removes expired messages.</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.messageBoardStorageUid">
-				<source>The message board storage uid:</source>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalidPage.messageBoardStorageUid">
-				<source>The specified message board storage uid is not a valid page.</source>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.messageBoardOnlineTime">
-				<source>Online time (days)</source>
+				<source>Storage folder of the messages</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.messageBoardPageUid">
-				<source>Page uid of the message board page</source>
+				<source>Page with the message board</source>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalidUrl.messageBoardPageUid">
-				<source>The specified page uid is invalid.</source>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.validtyPeriod">
-				<source>Validity period of the posts in days</source>
+				<source>Validity of messages without expiry date (days)</source>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalid.validtyPeriod">
-				<source>The specified validity period is invalid.</source>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.subject">
-				<source>Subject-Text of the informer mail</source>
+				<source>Email subject</source>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.subject.default">
-				<source>Message board is updated</source>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.required.subject">
-				<source>The subject text is required.</source>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.senderName">
-				<source>Sender name (If you leave this field blank, a default name will be used)</source>
+				<source>Sender name (empty: system default)</source>
 			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.siteIdentifier">
-				<source>Site identifier</source>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.siteNotFound.siteIdentifier">
-				<source>Site with specified identifier not found.</source>
-			</trans-unit>
-
-			<trans-unit id="task.messageBoardInformation.hint.title">
-				<source>Hint</source>
+				<source>Site</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.hint.text">
-				<source>This task needs frontend users. This task takes all frontend users from folders with a marker: "Contains plugin: Website user" (module).</source>
+				<source>The emails go to the frontend users in folders marked "Contains plugin: Website users".</source>
 			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.infoMail.salutation">
 				<source>Hello %s</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.infoMail.teaser">
-				<source>Someone has posted something new on the &lt;a href="%s"&gt;bulletin board&lt;/a&gt; or changed their existing message.</source>
+				<source>Someone has published "%s" on the message board or changed their existing message.</source>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.infoMail.footer">
-				<source>Best regards, 
-your webmaster</source>
+				<source>Best regards,
+Your website team</source>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.updateMail.senderName">
-				<source>Informer service</source>
+			<trans-unit id="messageboard.form.insertImage">
+				<source>Insert image</source>
 			</trans-unit>
-			
+			<trans-unit id="messageboard.error.tooLarge">
+				<source>The message was not saved: it is too large. Use fewer images.</source>
+			</trans-unit>
+			<trans-unit id="task.messageBoardInformation.infoMail.imageOnly">
+				<source>a new picture</source>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

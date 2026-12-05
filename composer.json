@@ -1,27 +1,41 @@
 {
-	"name" : "cylancer/cy_messageboard",
-	"type" : "typo3-cms-extension",
-	"license" : "GPL-2.0-or-later",
-	"description" : "A simple message board for the fe user",
-	"authors" : [{
-			"name" : "C. Gogolin",
-			"role" : "Developer"
-		}, {
-			"name" : "C. Gogolin",
-			"role" : "Product Manager"
+	"name": "cylancer/cy_messageboard",
+	"type": "typo3-cms-extension",
+	"description": "Message board - A simple message board for frontend users: logged-in frontend users publish one message each for other frontend users and can be informed by email about changes.",
+	"license": "GPL-2.0-or-later",
+	"require": {
+		"php": "^8.2",
+		"typo3/cms-core": "^14.3",
+		"typo3/cms-extbase": "^14.3",
+		"typo3/cms-fluid": "^14.3",
+		"typo3/cms-frontend": "^14.3",
+		"typo3/cms-scheduler": "^14.3",
+		"typo3/html-sanitizer": "^2.4"
+	},
+	"autoload": {
+		"psr-4": {
+			"Cylancer\\CyMessageboard\\": "Classes/"
+		}
+	},
+	"authors": [
+		{
+			"name": "C. Gogolin",
+			"email": "service@cylancer.net",
+			"role": "developer"
 		}
 	],
-	"require" : {
-		"typo3/cms-core" : "^13.4"
-	},
-	"autoload" : {
-		"psr-4" : {
-			"Cylancer\\CyMessageboard\\" : "Classes/"
+	"extra": {
+		"typo3/cms": {
+			"extension-key": "cy_messageboard",
+			"version": "5.6.1",
+			"Package": {
+				"providesPackages": {}
+			}
 		}
 	},
-	"extra" : {
-		"typo3/cms" : {
-			"extension-key" : "cymessageboard"
-		}
-	}
+	"keywords": [
+		"TYPO3 CMS",
+		"message board",
+		"frontend user"
+	]
 }

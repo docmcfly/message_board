@@ -1,0 +1,16 @@
+categories:
+  cyMessageboard: ~
+
+settings:
+  cyMessageboard.view.templateRootPath:
+    default: ''
+    type: string
+    category: cyMessageboard
+  cyMessageboard.view.partialRootPath:
+    default: ''
+    type: string
+    category: cyMessageboard
+  cyMessageboard.view.layoutRootPath:
+    default: ''
+    type: string
+    category: cyMessageboard

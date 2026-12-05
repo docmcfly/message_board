@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-03-18T15:36:48Z" product-name="participants">
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_messageboard/Resources/Private/Language/locallang_be_userSettings.xlf" product-name="cy_messageboard">
 		<header/>
 		<body>
 			<trans-unit id="plugin.name">
-				<source>Plugin for the user message board settings</source>
+				<source>Message board: user settings</source>
 			</trans-unit>
 			<trans-unit id="plugin.description">
-				<source>With this plugin the user can set the proteries of the message board.</source>
+				<source>Logged-in frontend users choose whether they are informed by email.</source>
 			</trans-unit>
 		</body>
 	</file>

@@ -3,34 +3,38 @@
 	<sheets>
 		<sDEF>
 			<ROOT>
-				<TCEforms>
-					<sheetTitle>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.title
-					</sheetTitle>
-				</TCEforms>
+				<sheetTitle>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.title</sheetTitle>
 				<type>array</type>
 				<el>
 					<settings.userLink>
-						<exclude>1</exclude>
-						<label>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.settings.userLink.title
-						</label>
+						<label>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.settings.userLink.title</label>
 						<config>
-							<type>input</type>
-							<renderType>inputLink</renderType>
+							<type>link</type>
 						</config>
 					</settings.userLink>
 					<settings.onlineTime>
-						<exclude>1</exclude>
-						<label>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.settings.onlineTime.title
-						</label>
+						<label>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.settings.onlineTime.title</label>
 						<config>
-							<type>input</type>
-							<eval>num, int,required</eval>
+							<type>number</type>
+							<required>1</required>
 							<range>
 								<lower>1</lower>
 							</range>
 							<default>30</default>
 						</config>
 					</settings.onlineTime>
+					<settings.imageWidth>
+						<label>LLL:EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf:flexforms_general.settings.imageWidth.title</label>
+						<config>
+							<type>number</type>
+							<required>1</required>
+							<range>
+								<lower>100</lower>
+								<upper>4000</upper>
+							</range>
+							<default>1024</default>
+						</config>
+					</settings.imageWidth>
 				</el>
 			</ROOT>
 		</sDEF>

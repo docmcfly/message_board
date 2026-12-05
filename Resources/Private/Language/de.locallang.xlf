@@ -1,174 +1,130 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-04-20T10:30:35Z" product-name="message-board">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_messageboard/Resources/Private/Language/locallang.xlf" product-name="cy_messageboard">
+		<header/>
 		<body>
 			<trans-unit id="messageboard.form.update.submit">
 				<source>Update</source>
-				<target state="tanslated">Aktualisieren</target>
+				<target state="translated">Aktualisieren</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.update.submit.title">
 				<source>Update</source>
-				<target state="tanslated">Aktualisieren</target>
+				<target state="translated">Aktualisieren</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.create.submit">
 				<source>Save</source>
-				<target state="tanslated">Speichern</target>
-			</trans-unit>
-			<trans-unit id="messageboard.form.create.submit.title">
-				<source>Add</source>
-				<target state="tanslated">Hinzufügen</target>
+				<target state="translated">Speichern</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.remove.submit">
 				<source>Remove</source>
-				<target state="tanslated">Entfernen</target>
+				<target state="translated">Entfernen</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.remove.submit.title">
 				<source>Remove</source>
-				<target state="tanslated">Entfernen</target>
+				<target state="translated">Entfernen</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.ownMessage.create">
 				<source>Create a new message</source>
-				<target state="tanslated">Neue Nachricht veröffentichen</target>
+				<target state="translated">Neue Nachricht veröffentlichen</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.ownMessage.editOrDelete">
-				<source>Edit or delete the public message</source>
-				<target state="tanslated">Deine veröffentlichte Nachricht bearbeiten oder löschen:</target>
+				<source>Edit or delete your published message</source>
+				<target state="translated">Deine veröffentlichte Nachricht bearbeiten oder löschen:</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.message.createOrEdit">
-				<source>Timestamp of creation or last edit</source>
-				<target state="tanslated">Zeitpunkt der Erstellung bzw. der letzten Bearbeitung</target>
+				<source>Created or last edited</source>
+				<target state="translated">Zeitpunkt der Erstellung bzw. der letzten Bearbeitung</target>
 			</trans-unit>
 			<trans-unit id="messageboard.form.message.deleteDate">
-				<source>Delete date</source>
-				<target state="tanslated">Löschdatum</target>
+				<source>Deletion date</source>
+				<target state="translated">Löschdatum</target>
 			</trans-unit>
-			
+			<trans-unit id="messageboard.error.notLoggedIn">
+				<source>You are not logged in.</source>
+				<target state="translated">Du bist nicht angemeldet.</target>
+			</trans-unit>
 			<trans-unit id="messageBoard.settings.title">
-				<source>Setting of the message board</source>
-				<target>Einstellung - Anschlagtafel</target>
+				<source>Message board settings</source>
+				<target state="translated">Einstellungen zur Anschlagtafel</target>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.infoMailWhenMessageBoardChanged">
-				<source>Sends an email if the message board is changed.</source>
-				<target>Sendet eine Benachtigungs-E-Mail, wenn die Anschlagtafel verändert wurde.</target>
+				<source>Send me an email when the message board changes.</source>
+				<target state="translated">Benachrichtige mich per E-Mail, wenn sich die Anschlagtafel ändert.</target>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.infoMailWhenMessageBoardChanged.hint">
-				<source>Info mail contains only add or change information.</source>
-				<target>Über folgende Änderungen wird man informiert: 
-				a) Wenn eine neue Meldung auf der Anschlagtafel veröffentlicht wurde.
-				b) Wenn eine bestehende Meldung verändert wurde.</target>
+				<source>You are informed about new and changed messages.</source>
+				<target state="translated">Du wirst über neue und geänderte Nachrichten informiert.</target>
 			</trans-unit>
 			<trans-unit id="messageBoard.settings.form.submit">
 				<source>Save</source>
-				<target>Speichern</target>
+				<target state="translated">Speichern</target>
 			</trans-unit>
-
 			<trans-unit id="messageBoard.settings.error.notLoggedIn">
 				<source>You are not logged in.</source>
-				<target>Sie sind nicht eingeloggt.</target>
+				<target state="translated">Du bist nicht angemeldet.</target>
 			</trans-unit>
-			
-			
 			<trans-unit id="task.messageBoardInformation.title">
-				<source>Message board change informater</source>
-				<target>Anschlagtafel - Änderungsmelder</target>
+				<source>Message board: notification</source>
+				<target state="translated">Anschlagtafel: Benachrichtigung</target>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.description">
-				<source>Informs the user if the message board is changed.</source>
-				<target>Informiert die Nutzer, wenn die Anschlagtafel aktualisiert wurde.</target>
+				<source>Sends info emails about changes and removes expired messages.</source>
+				<target state="translated">Verschickt Info-E-Mails zu Änderungen und löscht abgelaufene Nachrichten.</target>
 			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.messageBoardStorageUid">
-				<source>The message board storage uid:</source>
-				<target>Speicherort der Einträge:</target>
+				<source>Storage folder of the messages</source>
+				<target state="translated">Speicherort der Nachrichten</target>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalidPage.messageBoardStorageUid">
-				<source>The specified message board storage uid is not a valid page.</source>
-				<target>Der angegebene Speicherort der Einträge ist kein gültige Seite. </target>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.messageBoardPageUid">
-				<source>Page uid of the message board page</source>
-				<target state="tanslated">Seiten-Uid der Anschlagtafel</target>
+				<source>Page with the message board</source>
+				<target state="translated">Seite mit der Anschlagtafel</target>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalidPage.messageBoardPageUid">
-				<source>The specified page uid is invalid.</source>
-				<target>Die angegebene Seiten-Uid ist ungültig. </target>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.validtyPeriod">
-				<source>Validity period of the posts in days</source>
-				<target state="tanslated">Gültigkeitszeitraum der Posts in Tagen</target>
+				<source>Validity of messages without expiry date (days)</source>
+				<target state="translated">Gültigkeit von Nachrichten ohne Ablaufdatum (Tage)</target>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.invalid.validtyPeriod">
-				<source>The specified validity period is invalid.</source>
-				<target>Der angegebene Gültigkeitszeitraum ist ungültig. </target>
-			</trans-unit>
-
-
-
-			<trans-unit id="task.messageBoardInformation.siteIdentifier">
-				<source>Site identifier</source>
-				<target state="tanslated">Site Identifier (Eindeutige Kennung)</target>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.siteNotFound.siteIdentifier">
-				<source>Site with specified identifier not found.</source>
-				<target state="tanslated">Site mit dem angebebenen identifier wurde nicht gefunden.</target>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.subject">
-				<source>Subject-Text of the informer mail</source>
-				<target>Betreff-Text der Info-Mail</target>
+				<source>Email subject</source>
+				<target state="translated">Betreff der E-Mail</target>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.subject.default">
-				<source>Message board is updated</source>
-				<target>Neues auf der Anschlagtafel</target>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.error.required.subject">
-				<source>The subject text is required.</source>
-				<target state="tanslated">Der Betreff-Text ist verpflichtend.</target>
-			</trans-unit>
-
 			<trans-unit id="task.messageBoardInformation.senderName">
-				<source>Sender name (If you leave this field blank, a default name will be used)</source>
-				<target>Absendername (Wenn Sie dieses Feld leer lassen, wird ein Standardname verwendet)</target>
+				<source>Sender name (empty: system default)</source>
+				<target state="translated">Absendername (leer: Systemvorgabe)</target>
 			</trans-unit>
-
-			<trans-unit id="task.messageBoardInformation.hint.title">
-				<source>Hint</source>
-				<target>Hinweis</target>
+			<trans-unit id="task.messageBoardInformation.siteIdentifier">
+				<source>Site</source>
+				<target state="translated">Site</target>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.hint.text">
-				<source>This task needs frontend users. This task takes all frontend users from folders with a marker: "Contains plugin: Website user" (module).</source>
-				<target>Diese Aufgabe verwendet Website-Benutzer. Die Nutzer werden aus den Ordner bezogen, bei denen der Marker "Enthält Plug-In: Website-Benutzer" [module] tragen.</target>
+				<source>The emails go to the frontend users in folders marked "Contains plugin: Website users".</source>
+				<target state="translated">Die E-Mails gehen an die Website-Benutzer in Ordnern mit der Markierung "Enthält Erweiterung: Website-Benutzer".</target>
 			</trans-unit>
-
-			
 			<trans-unit id="task.messageBoardInformation.infoMail.salutation">
 				<source>Hello %s</source>
-				<target>Hallo %s</target>
+				<target state="translated">Hallo %s</target>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.infoMail.teaser">
-				<source>Someone has posted something new on the &lt;a href="%s"&gt;bulletin board&lt;/a&gt; or changed their existing message.</source>
-				<target>Jemand hat "%s" auf der Anschlagtafel veröffentlicht oder seine bestehende Nachricht geändert.</target>
-			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.infoMail.body">
-				<source></source>
-				<target></target>
+				<source>Someone has published "%s" on the message board or changed their existing message.</source>
+				<target state="translated">Jemand hat "%s" auf der Anschlagtafel veröffentlicht oder seine bestehende Nachricht geändert.</target>
 			</trans-unit>
 			<trans-unit id="task.messageBoardInformation.infoMail.footer">
-				<source>Best regards, 
-your webmaster</source>
-				<target>Schöne Grüße
-Dein Webmaster</target>
+				<source>Best regards,
+Your website team</source>
+				<target state="translated">Schöne Grüße
+Dein Website-Team</target>
 			</trans-unit>
-			<trans-unit id="task.messageBoardInformation.updateMail.senderName">
-				<source>Informer service</source>
-				<target>Informationsservice</target>
+			<trans-unit id="messageboard.form.insertImage">
+				<source>Insert image</source>
+				<target state="translated">Bild einfügen</target>
 			</trans-unit>
-			
-			
-			
+			<trans-unit id="messageboard.error.tooLarge">
+				<source>The message was not saved: it is too large. Use fewer images.</source>
+				<target state="translated">Die Nachricht wurde nicht gespeichert: Sie ist zu groß. Verwende weniger Bilder.</target>
+			</trans-unit>
+			<trans-unit id="task.messageBoardInformation.infoMail.imageOnly">
+				<source>a new picture</source>
+				<target state="translated">ein neues Bild</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>

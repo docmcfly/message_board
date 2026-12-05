@@ -6,3 +6,4 @@ services:
 
   Cylancer\CyMessageboard\:
     resource: '../Classes/*'
+    exclude: '../Classes/Domain/Model/*'
