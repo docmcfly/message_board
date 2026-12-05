@@ -1,0 +1,3 @@
+TinyMCE 8.10.2 (self-hosted, licensed under GPL v2 or later, see license.md; the editor is initialised with license_key 'gpl').
+Language pack: tinymce-i18n 26.11.2 (langs/de.js, see langs/LICENSE.md).
+Only the files that are used by cy_messageboard are included.

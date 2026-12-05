@@ -1,13 +1,13 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-04-20T10:30:35Z" product-name="message-board">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file source-language="en" datatype="plaintext" original="EXT:cy_messageboard/Resources/Private/Language/locallang_db.xlf" product-name="cy_messageboard">
+		<header/>
 		<body>
 			<trans-unit id="tx_cymessageboard_domain_model_message">
-				<source>Message of a frontend user</source>
+				<source>Message board entry</source>
 			</trans-unit>
 			<trans-unit id="tx_cymessageboard_domain_model_message.user">
-				<source>Frontend user</source>
+				<source>Author</source>
 			</trans-unit>
 			<trans-unit id="tx_cymessageboard_domain_model_message.text">
 				<source>Message text</source>
@@ -21,22 +21,12 @@
 			<trans-unit id="tx_cymessageboard_domain_model_message.changed">
 				<source>Record is changed</source>
 			</trans-unit>
-			<trans-unit id="tx_cymessageboard_board.name">
-				<source>Message board</source>
-			</trans-unit>
-			<trans-unit id="tx_cymessageboard_board.description">
-				<source>The fe users can publish a message for other fe users.</source>
-			</trans-unit>
 			<trans-unit id="tx_cymessageboard_domain_model_user.info_mail_when_message_board_changed">
-				<source>Send a info mail when the message board is changed.</source>
+				<source>Info email on message board changes</source>
 			</trans-unit>
 			<trans-unit id="tx_cymessageboard_domain_model_user.tab_settings">
 				<source>Message board</source>
 			</trans-unit>
-			<trans-unit id="tx_cymessageboard_domain_model_user.tx_extbase_type">
-				<source>Message board</source>
-			</trans-unit>
-			
 		</body>
 	</file>
 </xliff>

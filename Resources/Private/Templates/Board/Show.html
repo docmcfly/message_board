@@ -1,12 +1,5 @@
-<!DOCTYPE html PUBLIC "-//WC//DTD XHTML . Strict//EN" "http://www.w.org/TR/xhtml/DTD/xhtml-strict.dtd">
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true"
-	xmlns="http://www.w.org//xhtml" xml:lang="en" lang="en">
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
 
-<head>
-	<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-</head>
-
-<body>
 	<f:layout name="Default" />
 	<f:section name="content">
 		<f:security.ifAuthenticated>
@@ -19,11 +12,12 @@
 		</f:security.ifAuthenticated>
 	</f:section>
 	<f:section name="authenticated">
-		<f:asset.script identifier="ckeditor.js"
-			src="EXT:cy_messageboard/Resources/Public/JavaScript/ckeditor/build/ckeditor.js" />
+		<f:asset.css identifier="tx_messageboard.css" href="EXT:cy_messageboard/Resources/Public/Css/tx_messageboard.css" />
+		<f:asset.script identifier="tinymce.js" src="EXT:cy_messageboard/Resources/Public/JavaScript/tinymce/tinymce.min.js" />
 		<f:asset.script identifier="tx_messageboard_custom.js"
 			src="EXT:cy_messageboard/Resources/Public/JavaScript/tx_messageboard_custom.js" defer="true" />
 		<div class="container pl-0">
+			<f:flashMessages />
 			<f:if condition="{isCurrentUserMessagePersistent}">
 				<f:then>
 					<f:form action="save" name="currentUserMessage" object="{currentUserMessage}"
@@ -37,7 +31,8 @@
 						</div>
 						<div class="row ">
 							<div class="col-12">
-								<f:form.textarea id="text" property="text" class="form-control" />
+								<f:form.textarea id="text" property="text" class="form-control" rows="8"
+									data="{maximagewidth: maxImageWidth, imagelabel: '{f:translate(key: \'messageboard.form.insertImage\')}'}" />
 							</div>
 						</div>
 						<div class="row mt-2 g-1 ">
@@ -47,10 +42,10 @@
 									title="{f:translate(key: 'messageboard.form.update.submit.title')}" />
 							</div>
 							<div class="col-4">
-								<f:link.action class="btn btn-dark text-white w-100 " action="remove"
+								<button type="submit" form="tx-messageboard-remove" class="btn btn-dark text-white w-100"
 									title="{f:translate(key: 'messageboard.form.remove.submit.title')}">
 									<f:translate key="messageboard.form.remove.submit" />
-								</f:link.action>
+								</button>
 							</div>
 							<div class="col-4">
 								<div class=" btn btn-dark text-white w-100 fs-7 " aria-disabled="disabled">
@@ -60,6 +55,7 @@
 							</div>
 						</div>
 					</f:form>
+					<f:form action="remove" id="tx-messageboard-remove" />
 				</f:then>
 				<f:else>
 					<f:form action="save" name="currentUserMessage" object="{currentUserMessage}"
@@ -73,7 +69,8 @@
 						</div>
 						<div class="row ">
 							<div class="col-12">
-								<f:form.textarea id="text" property="text" class="form-control" />
+								<f:form.textarea id="text" property="text" class="form-control" rows="8"
+									data="{maximagewidth: maxImageWidth, imagelabel: '{f:translate(key: \'messageboard.form.insertImage\')}'}" />
 							</div>
 						</div>
 						<div class="row  mt-2 g-1 ">
@@ -123,10 +120,9 @@
 	<f:section name="nonauthenticated">
 		<div class="card-body">
 			<div class="card-text">
-				<f:translate key="commitmentSettings.error.notLoggedIn" />
+				<f:translate key="messageboard.error.notLoggedIn" />
 			</div>
 		</div>
 	</f:section>
-</body>
 
 </html>

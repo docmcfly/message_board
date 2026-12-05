@@ -1,21 +1,12 @@
 <html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
-<head>
-	<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
-</head>
-<body>
-<f:layout name="MessageBoardInfoMail"/>
-<f:section name="content"><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.salutation" arguments="{0:user.name}" />
-<f:variable name="text"><f:format.stripTags>{message.text -> f:format.crop(maxCharacters: 40, append='...')}</f:format.stripTags></f:variable>
+<f:layout name="MessageBoardInfoMail" />
+<f:section name="content"><f:format.raw><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.salutation" arguments="{0: user.name}" /></f:format.raw>
 
-<f:format.raw><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.teaser"  arguments="{0:text}" /></f:format.raw>
-<f:uri.page linkAccessRestrictedPages="true"  absolute="true" pageUid="{pageUid}" noCache="true" />
+<f:variable name="excerpt"><f:format.trim><f:format.htmlentitiesDecode><f:format.stripTags>{message.text -> f:format.crop(maxCharacters: 40)}</f:format.stripTags></f:format.htmlentitiesDecode></f:format.trim></f:variable>
+<f:variable name="text"><f:if condition="{excerpt}"><f:then><f:format.raw>{excerpt}</f:format.raw></f:then><f:else><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.imageOnly" /></f:else></f:if></f:variable>
+<f:format.raw><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.teaser" arguments="{0: text}" /></f:format.raw>
+<f:uri.page pageUid="{pageUid}" absolute="true" noCache="true" linkAccessRestrictedPages="true" />
 
-<f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.body" />
-
-<f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.footer" />
- 
-<f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.regards" />
+<f:format.raw><f:translate key="LLL:EXT:cy_messageboard/Resources/Private/Language/locallang.xlf:task.messageBoardInformation.infoMail.footer" /></f:format.raw>
 </f:section>
-</body></html>
-
-
+</html>

@@ -1,15 +1,7 @@
-<!DOCTYPE html PUBLIC "-//WC//DTD XHTML . Strict//EN"
-	"http://www.w.org/TR/xhtml/DTD/xhtml-strict.dtd">
-<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" xmlns:c="http://typo3.org/ns/Cylancer/Participants/ViewHelpers"
-	data-namespace-typo3-fluid="true" xmlns="http://www.w.org//xhtml" xml:lang="en" lang="en"
->
-<head>
-<meta http-equiv="content-type" content="text/html;charset=utf-8" />
-</head>
-<body>
+<html xmlns:f="http://typo3.org/ns/TYPO3/CMS/Fluid/ViewHelpers" data-namespace-typo3-fluid="true">
+
 	<f:layout name="Default" />
 	<f:section name="content">
-		<f:format.htmlentitiesDecode>{specialForcesColor}</f:format.htmlentitiesDecode>
 		<div class="card profile messageBoard settings">
 			<f:security.ifAuthenticated>
 				<f:then>
@@ -28,8 +20,8 @@
 			</h4>
 			<f:form action="save" name="settings" object="{settings}" enctype="multipart/form-data">
 				<div class="form-check">
-					<f:form.checkbox id="infoMailWhenMessageBoardChanged" property="infoMailWhenMessageBoardChanged" value="someValue" class="form-check-input" />
-					&nbsp;&nbsp;&nbsp; <label for="infoMailWhenPersonalDutyRosterChanged"><f:format.nl2br><f:translate key="messageBoard.settings.form.infoMailWhenMessageBoardChanged" /></f:format.nl2br></label>
+					<f:form.checkbox id="infoMailWhenMessageBoardChanged" property="infoMailWhenMessageBoardChanged" value="1" class="form-check-input" />
+					<label for="infoMailWhenMessageBoardChanged" class="form-check-label"><f:format.nl2br><f:translate key="messageBoard.settings.form.infoMailWhenMessageBoardChanged" /></f:format.nl2br></label>
 					<details><f:format.nl2br><f:translate key="messageBoard.settings.form.infoMailWhenMessageBoardChanged.hint" /></f:format.nl2br></details>
 				</div>
 				<div class="form-check" style="margin-top:1rem;">
@@ -45,5 +37,5 @@
 			</div>
 		</div>
 	</f:section>
-</body>
+
 </html>

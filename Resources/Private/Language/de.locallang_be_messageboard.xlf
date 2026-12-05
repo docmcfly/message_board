@@ -1,31 +1,32 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
-<xliff version="1.0">
-	<file source-language="en" datatype="plaintext" original="messages" date="2020-03-18T15:36:48Z" product-name="participants">
-		<header />
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" version="1.2">
+	<file target-language="de" source-language="en" datatype="plaintext" original="EXT:cy_messageboard/Resources/Private/Language/locallang_be_messageboard.xlf" product-name="cy_messageboard">
+		<header/>
 		<body>
 			<trans-unit id="plugin.name">
-				<source>Plugin for the message board</source>
-				<target>Die Anschlagtafel</target>
+				<source>Message board</source>
+				<target state="translated">Anschlagtafel</target>
 			</trans-unit>
 			<trans-unit id="plugin.description">
 				<source>This plugin displays the message board.</source>
-				<target>Dieses Plugin zeigt die Anschlagtafel.</target>
+				<target state="translated">Dieses Plugin zeigt die Anschlagtafel.</target>
 			</trans-unit>
-
-
 			<trans-unit id="flexforms_general.title">
-				<source>Settings</source>
-				<target state="tanslated">Einstellungen</target>
+				<source>Common settings</source>
+				<target state="translated">Einstellungen</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.userLink.title">
-				<source>Users list link</source>
-				<target state="tanslated">Link zur Nutzerliste</target>
+				<source>Link to the user list</source>
+				<target state="translated">Link zur Personenliste</target>
 			</trans-unit>
 			<trans-unit id="flexforms_general.settings.onlineTime.title">
-				<source>Online time (days)</source>
-				<target state="tanslated">Onlinezeit (Tage)</target>
+				<source>Display period (days)</source>
+				<target state="translated">Anzeigedauer (Tage)</target>
 			</trans-unit>
-
+			<trans-unit id="flexforms_general.settings.imageWidth.title">
+				<source>Maximum image width (pixels)</source>
+				<target state="translated">Maximale Bildbreite (Pixel)</target>
+			</trans-unit>
 		</body>
 	</file>
 </xliff>
